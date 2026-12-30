@@ -1,0 +1,137 @@
+/* استفاده از فونت Inter برای اعداد و انگلیسی‌ها، و فونت سیستم برای فارسی */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f1ea; /* رنگ کاغذ قدیمی/کلاسیک */
+    color: #2c3e50;
+    line-height: 1.8;
+    font-family: Tahoma, Arial, sans-serif; /* جایگزین برای فارسی در صورت نبود فونت اصلی */
+}
+
+.article-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 50px 60px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-radius: 4px;
+}
+
+/* هدر مقاله */
+.article-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.category {
+    display: inline-block;
+    color: #e67e22;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.article-header h1 {
+    font-size: 36px;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.meta-data {
+    font-size: 14px;
+    color: #7f8c8d;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.featured-image {
+    margin-bottom: 40px;
+}
+
+.featured-image img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.caption {
+    text-align: center;
+    font-size: 13px;
+    color: #95a5a6;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+
+.article-body p {
+    margin-bottom: 25px;
+    font-size: 18px;
+    text-align: justify;
+}
+
+.lead {
+    font-size: 22px !important;
+    color: #34495e;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.article-body h2 {
+    font-size: 26px;
+    margin: 40px 0 20px 0;
+    color: #2c3e50;
+    padding-right: 15px;
+}
+
+
+blockquote {
+    margin: 40px 0;
+    padding: 20px 30px;
+    background-color: #fdfaf0;
+    font-style: italic;
+    font-size: 20px;
+    color: #7f8c8d;
+    border-radius: 4px;
+}
+
+/* فوتر و تگ‌ها */
+.article-footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.tags {
+    display: flex;
+    gap: 10px;
+}
+
+.tags span {
+    background-color: #ecf0f1;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #7f8c8d;
+}
+
+/* ریسپانسیو برای موبایل */
+@media (max-width: 768px) {
+    .article-container {
+        margin: 0;
+        padding: 30px 20px;
+    }
+    .article-header h1 {
+        font-size: 28px;
+    }
+}
